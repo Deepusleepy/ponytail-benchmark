@@ -20,7 +20,7 @@
   "dependencies": {
     "acorn": "^8.17.0",
     "acorn-walk": "^8.3.5",
-    "node-html-parser": "^8.0.3",
+    "node-html-parser": "^9.0.23",
     "postcss": "^8.5.15",
     "postcss-safe-parser": "^7.0.1"
   }
